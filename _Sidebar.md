@@ -5,6 +5,7 @@
   * [Single Step Registration](SingleStepRegistration)
   * [Login & Account Creation](Login)
   * [Messaging](Messaging)
+  * [Schedule Messaging](https://github.com/LOMENT-SDK/sdk-cashew-android/wiki/Schedule-Messaging)
   * [Change Password](ChangePassword)
   * [Edit Name](EditName)
   * [Edit Mobile Number](EditMobileNumber)
