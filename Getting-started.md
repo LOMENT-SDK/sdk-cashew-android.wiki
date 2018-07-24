@@ -34,3 +34,5 @@ compile 'loment:cashew-android-sdk:2.2.0'
 <meta-data android:name="amqp_message_server_url" android:value="" />
 <meta-data android:name="attachment_upload_download_url" android:value=""/>
 ```
+* Once the above steps are done, you are authorized to use the framework and its related functionality
+* In case of any queries or support please contact Loment team for support at support@loment.net
