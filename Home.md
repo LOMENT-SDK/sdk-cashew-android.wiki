@@ -11,7 +11,6 @@ The examples listed in this document target Android and are listed in Java.
   * [Messaging](Messaging)
   * [Schedule Messaging ](https://github.com/LOMENT-SDK/sdk-cashew-android/wiki/Schedule-Messaging)  
   * [Single Step Registration](SingleStepRegistration)
-  * [Change Password](ChangePassword)
   * [Edit Name](EditName)
   * [Edit Mobile Number](EditMobileNumber)
   * [Groups](Groups)
