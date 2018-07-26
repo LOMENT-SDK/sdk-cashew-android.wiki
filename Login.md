@@ -39,3 +39,35 @@ public void onAddAccountError(CNError error){
      //Handle account creation error
 }
 ```
+
+## Change Password
+
+If we want to change the password of the user on the server, we need to enter old password and new password. This is accomplished by calling UserManager().changePassword().
+
+<pre>
+new UserManager().changePassword(
+	context,
+	email,
+	password,
+	this);
+</pre>
+
+The Change password results are handled in the following callbacks:
+
+<pre>
+@Override
+public void onSuccess(Context context, Bundle bundle) {
+
+	//Handle Change Password Success
+}
+
+@Override
+
+public void onError(final Context context, CNError error, Bundle bundle) {
+	//Handle Change Password Error
+}
+</pre>
+
+
+
+
