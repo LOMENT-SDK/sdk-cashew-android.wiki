@@ -88,7 +88,7 @@ Receiver can be asked to acknowledge the received message by setting Read Acknow
 public void setMessageAck(int messageAck){
 //set read acknowledgement to a message
 }
-
+```
 ## Schedule Message
 
 With the new update v2.3.2 we can now schedule a message for later date and time.
