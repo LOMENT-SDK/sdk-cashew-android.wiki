@@ -8,8 +8,7 @@ The examples listed in this document target Android and are listed in Java.
 * Guides
   * [Registration](Registration)
   * [Login & Account Creation](Login)
-  * [Messaging](Messaging)
-  * [Schedule Messaging ](https://github.com/LOMENT-SDK/sdk-cashew-android/wiki/Schedule-Messaging)  
+  * [Messaging](Messaging) 
   * [Single Step Registration](SingleStepRegistration)
   * [Edit Name](EditName)
   * [Edit Mobile Number](EditMobileNumber)
