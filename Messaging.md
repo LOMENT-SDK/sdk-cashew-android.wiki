@@ -72,7 +72,7 @@ Receiver can be asked to acknowledge the received message by setting Read Acknow
 
 With the new update v2.3.2 we can now schedule a message for later date and time.
 
-This SelectDateViewController class will present a date picker. After choosing a date and time and tapping on done will add Schedule time to the current message. 
+A date picker will be displayed when we select schedule message option. After choosing a date and time and tapping on done will add Schedule time to the current message. 
 
 If a conversation has already been started that's ok, the function will just immediately return if a conversation is already created. After creating the conversation the last step is to send the message to the recipient. Before we can send a message, we need to setup event handlers so that we can tell if the schedule message was sent successfully or not.
 
