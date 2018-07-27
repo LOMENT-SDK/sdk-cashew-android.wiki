@@ -52,15 +52,38 @@ CNConversation conversation = getItem(position);
 conversation.getUnreadCount()
 ```
 
-## Setting Priority Indicator to a message
+## Priority Message
 
 Priority level can be set to a message by choosing from the given options(Low, Medium, High, and Highest).
 
-## Setting Expiration Time to a message
+## Expiry Message
 
 An expiration time in minutes can be set to a message. The message will be deleted from the receiver's conversation after expiration time ends. For example, if expiry time is set to 5 mins, then the message will be deleted from the receiver's conversation after 5 mins from the time receiver receives the message.
 
-## Setting Forward & Backup Restriction to a message
+## Forward & Backup Restriction Message
 
 A message can be restricted without forwarding further by the receiver by setting Forward Restriction to the message.  
 
+## Read Acknowledgement Message
+
+Receiver can be asked to acknowledge the received message by setting Read Acknowledgement request from sender side.
+
+## Schedule Message
+
+With the new update v2.3.2 we can now schedule a message for later date and time.
+
+This SelectDateViewController class will present a date picker. After choosing a date and time and tapping on done will add Schedule time to the current message. 
+
+If a conversation has already been started that's ok, the function will just immediately return if a conversation is already created. After creating the conversation the last step is to send the message to the recipient. Before we can send a message, we need to setup event handlers so that we can tell if the schedule message was sent successfully or not.
+
+```
+@Override
+public void onSchduleMessageSuccess(CNMessage message){
+	//Handle message sent successfully
+}
+
+@Override
+public void onScheduleMessageError(CNMessage message, CNError error){
+	//Handle message error
+}
+```
