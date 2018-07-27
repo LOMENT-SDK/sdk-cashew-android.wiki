@@ -56,17 +56,38 @@ conversation.getUnreadCount()
 
 Priority level can be set to a message by choosing from the given options(Low, Medium, High, and Highest).
 
+```
+public void setPriority(int priority){
+//set a priority level for the message
+}
+```
 ## Expiry Message
 
 An expiration time in minutes can be set to a message. The message will be deleted from the receiver's conversation after expiration time ends. For example, if expiry time is set to 5 mins, then the message will be deleted from the receiver's conversation after 5 mins from the time receiver receives the message.
 
+```
+public void setExpiry(int expiry){
+//set a time duration for the message to expire
+}
+```
 ## Forward & Backup Restriction Message
 
-A message can be restricted without forwarding further by the receiver by setting Forward Restriction to the message.  
+A message can be restricted without forwarding further by the receiver by setting Forward Restriction to the message. 
+
+```
+public void setRestricted(int restricted){
+//set forward restriction to a message
+}
+``` 
 
 ## Read Acknowledgement Message
 
 Receiver can be asked to acknowledge the received message by setting Read Acknowledgement request from sender side.
+
+```
+public void setMessageAck(int messageAck){
+//set read acknowledgement to a message
+}
 
 ## Schedule Message
 
@@ -87,3 +108,7 @@ public void onScheduleMessageError(CNMessage message, CNError error){
 	//Handle message error
 }
 ```
+
+## Adding Attachment(s) to a message
+
+Attachment(s) like Pictures, Take Photo, Video, Audio and Documents can be added to a message. Single or multiple attachments can be selected and all the selected attachments will be attached to the current message.
